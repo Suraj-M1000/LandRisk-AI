@@ -114,7 +114,7 @@ LandRisk-AI/
 After the project is published on GitHub, replace the placeholder below with the actual repository URL:
 
 ```powershell
-git clone <MY_GITHUB_REPOSITORY_URL>
+git clone git clone https://github.com/Suraj-M1000/LandRisk-AI.git
 cd LandRisk-AI
 ```
 
