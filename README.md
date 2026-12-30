@@ -32,7 +32,7 @@ LandRisk AI is a portfolio project inspired by the problem of identifying land a
 
 ## Machine Learning Workflow
 
-The application uses a Logistic Regression classifier, Decision Tree classifier, Support Vector Machines (SVM), Random Forest and Bagging Classifier to demonstrate risk classification from project information.
+The application uses Logistic Regression classifier, Decision Tree classifier, Support Vector Machines (SVM), Bagging Classifier and Random Forest Classifier to demonstrate risk classification from project information.
 
 The input features include:
 
